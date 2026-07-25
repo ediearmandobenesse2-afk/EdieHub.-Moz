@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EdieHub Moz</title>
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f4f7fb;
+    color:#222;
+}
+header{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+header h1{
+    font-size:42px;
+    margin:0;
+}
+header p{
+    font-size:20px;
+}
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    background:#25D366;
+    color:white;
+    padding:15px 30px;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+section{
+    padding:50px 20px;
+    max-width:1000px;
+    margin:auto;
+}
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+.card{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 5px 10px rgba(0,0,0,.1);
+}
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>EdieHub Moz</h1>
+<p>Transformamos ideias em cartazes criativos.</p>
+
+<a class="btn" href="https://wa.me/258SEUNUMERO">
+Encomendar pelo WhatsApp
+</a>
+
+</header>
+
+<section>
+
+<h2>Os nossos serviços</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🎉 Cartazes para Eventos</h3>
+<p>Aniversários, casamentos, igrejas e festas.</p>
+</div>
+
+<div class="card">
+<h3>🏪 Negócios</h3>
+<p>Promoções, publicidade e marketing.</p>
+</div>
+
+<div class="card">
+<h3>📱 Redes Sociais</h3>
+<p>Posts profissionais para Facebook, Instagram e WhatsApp.</p>
+</div>
+
+<div class="card">
+<h3>🎓 Escolas</h3>
+<p>Cartazes para palestras, seminários e actividades escolares.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Porquê escolher a EdieHub Moz?</h2>
+
+<ul>
+<li>✔ Design moderno</li>
+<li>✔ Atendimento rápido</li>
+<li>✔ Preços acessíveis</li>
+<li>✔ Entrega digital</li>
+</ul>
+
+</section>
+
+<footer>
+
+<h3>EdieHub Moz</h3>
+
+<p>WhatsApp: +258 SEU NÚMERO</p>
+
+<p>Email: contacto@ediehub.com</p>
+
+<p>© 2026 EdieHub Moz. Todos os direitos reservados.</p>
+
+</footer>
+
+</body>
+</html>
